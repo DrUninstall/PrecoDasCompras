@@ -6568,6 +6568,11 @@ const leitePriceHistory = [
     "date": "2026-12-06",
     "price": null,
     "pricePerKg": null
+  },
+  {
+    "date": "2026-12-07",
+    "price": null,
+    "pricePerKg": null
   }
 ];
 module.exports = leitePriceHistory;
