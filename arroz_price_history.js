@@ -6598,6 +6598,11 @@ const arrozPriceHistory = [
     "date": "2026-12-08",
     "price": null,
     "pricePerKg": null
+  },
+  {
+    "date": "2026-12-09",
+    "price": null,
+    "pricePerKg": null
   }
 ];
 module.exports = arrozPriceHistory;
