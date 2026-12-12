@@ -5768,6 +5768,11 @@ const azeitePriceHistory = [
     "date": "2026-12-11",
     "price": null,
     "pricePerKg": null
+  },
+  {
+    "date": "2026-12-12",
+    "price": null,
+    "pricePerKg": null
   }
 ];
 module.exports = azeitePriceHistory;
