@@ -4613,6 +4613,11 @@ const paoPriceHistory = [
     "date": "2026-12-19",
     "price": null,
     "pricePerKg": null
+  },
+  {
+    "date": "2026-12-20",
+    "price": null,
+    "pricePerKg": null
   }
 ];
 module.exports = paoPriceHistory;
