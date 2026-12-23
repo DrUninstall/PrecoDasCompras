@@ -4733,6 +4733,11 @@ const feijaoPriceHistory = [
     "date": "2026-12-22",
     "price": 1.19,
     "pricePerKg": null
+  },
+  {
+    "date": "2026-12-23",
+    "price": null,
+    "pricePerKg": null
   }
 ];
 module.exports = feijaoPriceHistory;

@@ -4743,6 +4743,11 @@ const bolachasPriceHistory = [
     "date": "2026-12-22",
     "price": null,
     "pricePerKg": null
+  },
+  {
+    "date": "2026-12-23",
+    "price": null,
+    "pricePerKg": null
   }
 ];
 module.exports = bolachasPriceHistory;
