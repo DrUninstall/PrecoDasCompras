@@ -4988,6 +4988,11 @@ const queijoPriceHistory = [
     "date": "2026-12-23",
     "price": null,
     "pricePerKg": null
+  },
+  {
+    "date": "2026-12-24",
+    "price": null,
+    "pricePerKg": null
   }
 ];
 module.exports = queijoPriceHistory;
