@@ -5438,6 +5438,11 @@ const manteigaPriceHistory = [
     "date": "2026-12-24",
     "price": null,
     "pricePerKg": null
+  },
+  {
+    "date": "2026-12-25",
+    "price": null,
+    "pricePerKg": null
   }
 ];
 module.exports = manteigaPriceHistory;
